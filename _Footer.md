@@ -1,1 +1,1 @@
-Sebastian Hofer, Ruben Lauinger, Robin Thillmann, Patricia Weishaar
+© Sebastian Hofer, Ruben Lauinger, Robin Thillmann, Patricia Weishaar
