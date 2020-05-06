@@ -1,6 +1,6 @@
 **Why?**: _Warum gibt es unser Unternehmen, unser Produkt? Was ist unsere Vision, warum braucht uns die Welt, was können wir verändern, wo ist unser Antrieb?_
 
-> Wir möchten einen neuen Standard an Kundenbetreuung und Kundenorientierung schaffen, damit die Kunden in Verbindung mit intuitiv bedienbaren Anwendungen möglichst simpel den gewünschten und möglichst optimalen Versicherungsschutz erhalten und eine vollumfassende intensive Betreuung erhalten
+> Wir möchten einen neuen Standard an Kundenbetreuung und Kundenorientierung schaffen, damit die Kunden in Verbindung mit intuitiv bedienbaren Anwendungen simpel den gewünschten und optimalen Versicherungsschutz und eine vollumfassende intensive Betreuung erhalten
 	
 ___________________________________________________________________________________________________________
 
