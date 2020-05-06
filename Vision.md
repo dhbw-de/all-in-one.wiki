@@ -1,7 +1,6 @@
 **Why?**: _Warum gibt es unser Unternehmen, unser Produkt? Was ist unsere Vision, warum braucht uns die Welt, was können wir verändern, wo ist unser Antrieb?_
 
-> Wir wollen die Allerbesten sein, wie keiner vor uns war!
-	
+> Wir möchten Kunden in Versicherungsangelegenheiten optimal unterstützen und einen Versicherungsmakler darstellen, welcher für Digitalisierung, Kundenorientierung und Kundenbetreuung steht. 
 ___________________________________________________________________________________________________________
 
 **How?**: _Wie erreichen wir das? Wie unterscheiden wir uns von allen anderen? Was sind unsere Stärken, unsere Werte?_
