@@ -8,7 +8,7 @@ Bild | Demographische Daten | Psychographische Daten | Bedürfnisse/Ziele
 ## Person B: Justus Aurelius Reich
 Bild | Demographische Daten | Psychographische Daten | Bedürfnisse/Ziele
 ---|---|---|---
-![photo][photo2] | 23, aus Mannheim, single, verdient 90.000 Euro/ Jahr, tätig als Assistent der Geschäftsführung, Vater ist erfolgreicher Unternehmen, beschäftigt im Unternehmen seines Vaters | möchte eigenes Unternehmen gründen, möchte maximalen Profit mit möglichst geringen Aufwand/Kosten, möchte seinen  professionell wirken | Geld, Neid wecken, Erfolg, seinen Vater beeindrucken
+![photo][photo2] | 23, aus Mannheim, single, verdient 90.000 Euro/ Jahr, tätig als Assistent der Geschäftsführung, Vater ist erfolgreicher Unternehmer, beschäftigt im Unternehmen seines Vaters | möchte eigenes Unternehmen gründen, möchte maximalen Profit mit möglichst geringen Aufwand/Kosten, möchte professionell wirken | Geld, Neid wecken, Erfolg, seinen Vater beeindrucken
 
 ***
 ## Person C: Umberto Unternehmer
