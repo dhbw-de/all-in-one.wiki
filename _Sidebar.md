@@ -1,0 +1,1 @@
+Hierbei handelt es sich um die Vision unseres Unternehmens.
