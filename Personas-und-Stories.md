@@ -24,19 +24,19 @@ Bild | Demographische Daten | Psychographische Daten | Bedürfnisse/Ziele
 
 # User Story
 
-> „Als Mitarbeiter eines Versicherers möchte ich möglichst einfach und schnell viele Neukunden akquirieren, ohne enorme Kosten zu verursachen"
+> „Als Mitarbeiter eines Versicherers möchte ich möglichst einfach und schnell viele Neukunden akquirieren, um den Fachkräftemangel zu kompensieren und den Unternehmenserfolg zu sichern."
 
 ***
 
-> „Als Versicherungsnehmer möchte ich das beste Angebot und optimal betreut werden"
+> „Als Versicherungsnehmer möchte ich das beste Angebot und optimal betreut werden, um mich sicher zu fühlen und ein gutes Preis/Leistungs-Verhältnis zu erhalten."
 
 ***
 
-> „Als Versicherungsnehmer denke ich mein Vertrag ist weder günstig noch besonders attraktiv, jedoch fehlt mir die Expertise"
+> „Als Versicherungsnehmer denke ich mein Vertrag ist weder günstig noch besonders attraktiv, jedoch fehlt mir die Expertise, da mir sowohl das Fachwissen als auch der Überblick fehlt."
 
 ***
 
-> „Als Unternehmer möchte ich schnell und einfach Hilfe, wenn mal ein Schaden passiert"
+> „Als Unternehmer möchte ich schnell und einfach Hilfe, wenn mal ein Schaden passiert, damit ich möglichst wenig Streß habe."
 
 ***
 
@@ -44,4 +44,4 @@ Bild | Demographische Daten | Psychographische Daten | Bedürfnisse/Ziele
 
 ***
 
-> „Als Unternehmer möchte ich möglichst persönliche und wenige Ansprechpartner für möglichst viele Angelegenheiten"
+> „Als Unternehmer möchte ich möglichst persönliche und wenige Ansprechpartner für möglichst viele Angelegenheiten, damit Versicherungsangelegenheit auf einer persönlichen Ebene und möglichst einfach sind."
