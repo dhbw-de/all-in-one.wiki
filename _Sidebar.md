@@ -1,1 +1,1 @@
-![](C:\Users\Anwender\Pictures\Saved Pictures\Sonstiges)
+![](https://dhbw-de.github.io/all-in-one/images/logo.png)
