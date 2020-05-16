@@ -1,1 +1,1 @@
-![](https://dcassetcdn.com/design_img/2453268/607184/607184_12994336_2453268_0b888410_image.jpg)
+![](C:\Users\Anwender\Pictures\Saved Pictures\Sonstiges)
